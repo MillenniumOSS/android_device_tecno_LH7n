@@ -167,11 +167,6 @@
         <fqname>@1.0::IVideoTelephony/default</fqname>
     </hal>
     <hal format="hidl">
-        <name>vendor.transsion.hardware.tne.tneengine</name>
-        <transport>hwbinder</transport>
-        <fqname>@1.0::ITne/default</fqname>
-    </hal>
-    <hal format="hidl">
         <name>vendor.trustonic.tee</name>
         <transport>hwbinder</transport>
         <fqname>@1.1::ITee/default</fqname>
